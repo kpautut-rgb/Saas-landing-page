@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bocas – Increase Your Productivity</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ====== NAVBAR ====== -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar__inner">
+      <a href="#" class="navbar__logo">
+        <span class="logo-dot"></span>Bocas
+      </a>
+      <nav class="navbar__links">
+        <a href="#features">Features</a>
+        <a href="#how-it-works">How it Works</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#testimonials">Testimonials</a>
+      </nav>
+      <div class="navbar__actions">
+        <a href="#" class="btn btn--ghost">Sign In</a>
+        <a href="#" class="btn btn--primary">Get Started</a>
+      </div>
+      <button class="navbar__hamburger" id="hamburger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <!-- Mobile menu -->
+    <div class="navbar__mobile" id="mobileMenu">
+      <a href="#features">Features</a>
+      <a href="#how-it-works">How it Works</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#testimonials">Testimonials</a>
+      <a href="#" class="btn btn--ghost">Sign In</a>
+      <a href="#" class="btn btn--primary">Get Started</a>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ====== HERO ====== -->
+    <section class="hero" id="home">
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <div class="hero__badge">
+            <span class="badge__dot"></span> Productivity Platform
+          </div>
+          <h1 class="hero__title">
+            We're here to<br />
+            <span class="text-green">Increase your</span><br />
+            Productivity
+          </h1>
+          <p class="hero__desc">
+            Bocas brings your team together, automates repetitive tasks, and gives you
+            real-time analytics — so you can focus on what matters most.
+          </p>
+          <div class="hero__cta">
+            <a href="#" class="btn btn--primary btn--lg">Get Started Free</a>
+            <a href="#how-it-works" class="btn btn--outline btn--lg">
+              <svg width="20" height="20" fill="none" viewBox="0 0 24 24">
+                <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="1.5"/>
+                <polygon points="10,8 16,12 10,16" fill="currentColor"/>
+              </svg>
+              Watch Demo
+            </a>
+          </div>
+          <div class="hero__stats">
+            <div class="stat">
+              <strong>25K+</strong>
+              <span>Teams</span>
+            </div>
+            <div class="stat__divider"></div>
+            <div class="stat">
+              <strong>99.9%</strong>
+              <span>Uptime</span>
+            </div>
+            <div class="stat__divider"></div>
+            <div class="stat">
+              <strong>4.9★</strong>
+              <span>Rating</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero__visual">
+          <div class="hero__blob"></div>
+          <div class="hero__image-wrap">
+            <img
+              src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=520&q=80"
+              alt="Productivity illustration"
+              class="hero__img"
+            />
+            <!-- Floating cards -->
+            <div class="float-card float-card--top-right">
+              <svg width="18" height="18" fill="none" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7" stroke="#3CCF91" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <span>Task Completed</span>
+            </div>
+            <div class="float-card float-card--bottom-left">
+              <div class="mini-chart">
+                <div class="bar" style="height:30%"></div>
+                <div class="bar" style="height:60%"></div>
+                <div class="bar" style="height:45%"></div>
+                <div class="bar" style="height:80%"></div>
+                <div class="bar" style="height:55%"></div>
+              </div>
+              <span>Performance +32%</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====== SOCIAL PROOF ====== -->
+    <section class="social-proof">
+      <div class="container">
+        <p class="social-proof__text">More than <strong>25,000 teams</strong> use Bocas to collaborate smarter</p>
+        <div class="social-proof__logos">
+          <span class="brand-logo">Slack</span>
+          <span class="brand-logo">Notion</span>
+          <span class="brand-logo">Figma</span>
+          <span class="brand-logo">Linear</span>
+          <span class="brand-logo">Vercel</span>
+          <span class="brand-logo">Stripe</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====== HOW WE SUPPORT ====== -->
+    <section class="support" id="how-it-works">
+      <div class="container">
+        <div class="support__header">
+          <div class="section-tag">How it Works</div>
+          <h2 class="section-title">How we support our<br />partner all over the world</h2>
+        </div>
+        <div class="support__grid">
+          <div class="support__card">
+            <div class="support__icon support__icon--blue">
+              <svg width="24" height="24" fill="none" viewBox="0 0 24 24"><path d="M19 20H5a2 2 0 01-2-2V6a2 2 0 012-2h10l6 6v8a2 2 0 01-2 2z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M17 20v-8H7v8M7 4v4h8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <h3>Publishing</h3>
+            <p>Publish content and updates to your entire team in one click. Keep everyone aligned with ease.</p>
+          </div>
+          <div class="support__card">
+            <div class="support__icon support__icon--green">
+              <svg width="24" height="24" fill="none" viewBox="0 0 24 24"><path d="M18 20V10M12 20V4M6 20v-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <h3>Analytics</h3>
+            <p>Get deep insights into team performance, productivity trends, and project health in real-time.</p>
+          </div>
+          <div class="support__card">
+            <div class="support__icon support__icon--purple">
+              <svg width="24" height="24" fill="none" viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="9" cy="7" r="4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <h3>Engagement</h3>
+            <p>Foster team engagement with smart notifications, check-ins, and collaborative workflows.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====== FEATURES ====== -->
+    <section class="features" id="features">
+      <div class="container">
+        <div class="features__header">
+          <div class="section-tag">Our Features</div>
+          <h2 class="section-title">Our Features<br />you can get</h2>
+          <p class="section-desc">Everything your team needs to collaborate efficiently, ship faster, and stay organised — all in one place.</p>
+        </div>
+        <div class="features__grid">
+          <div class="feature-card">
+            <div class="feature-card__icon feature-card__icon--teal">
+              <svg width="28" height="28" fill="none" viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="9" cy="7" r="4" stroke="currentColor" stroke-width="1.5"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <h3>Collaborative Teams</h3>
+            <p>Work together in real-time. Assign tasks, leave comments, and see what everyone's working on without switching tools.</p>
+            <a href="#" class="feature-link">Learn more →</a>
+          </div>
+          <div class="feature-card feature-card--highlighted">
+            <div class="feature-card__badge">Popular</div>
+            <div class="feature-card__icon feature-card__icon--white">
+              <svg width="28" height="28" fill="none" viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="9" ry="3" stroke="currentColor" stroke-width="1.5"/><path d="M21 12c0 1.66-4.03 3-9 3S3 13.66 3 12" stroke="currentColor" stroke-width="1.5"/><path d="M3 5v14c0 1.66 4.03 3 9 3s9-1.34 9-3V5" stroke="currentColor" stroke-width="1.5"/></svg>
+            </div>
+            <h3>Cloud Storage</h3>
+            <p>Store, access, and share all your files securely from anywhere. Automatic backups keep your data safe at all times.</p>
+            <a href="#" class="feature-link feature-link--light">Learn more →</a>
+          </div>
+          <div class="feature-card">
+            <div class="feature-card__icon feature-card__icon--orange">
+              <svg width="28" height="28" fill="none" viewBox="0 0 24 24"><path d="M18 20V10M12 20V4M6 20v-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <h3>Daily Analytics</h3>
+            <p>Stay on top of your team's output with daily reports. Spot bottlenecks, track goals, and make data-driven decisions.</p>
+            <a href="#" class="feature-link">Learn more →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====== BENEFITS ====== -->
+    <section class="benefits">
+      <div class="container benefits__inner">
+        <div class="benefits__image-wrap">
+          <div class="benefits__blob"></div>
+          <img
+            src="https://images.unsplash.com/photo-1551434678-e076c223a692?w=540&q=80"
+            alt="Team working"
+            class="benefits__img"
+          />
+          <div class="benefits__badge">
+            <strong>+32%</strong>
+            <span>Productivity boost</span>
+          </div>
+        </div>
+        <div class="benefits__content">
+          <div class="section-tag">Benefits</div>
+          <h2 class="section-title">What Benefit Will<br />You Get</h2>
+          <p class="section-desc">Bocas helps teams move faster and smarter. Here's what you unlock when you get started:</p>
+          <ul class="benefits__list">
+            <li>
+              <span class="check-icon">✓</span>
+              Real-time collaboration across all devices and time zones
+            </li>
+            <li>
+              <span class="check-icon">✓</span>
+              Smart task automation — eliminate repetitive manual work
+            </li>
+            <li>
+              <span class="check-icon">✓</span>
+              Centralised workspace: files, chats, and tasks in one place
+            </li>
+            <li>
+              <span class="check-icon">✓</span>
+              Actionable analytics and performance dashboards
+            </li>
+            <li>
+              <span class="check-icon">✓</span>
+              Enterprise-grade security with end-to-end encryption
+            </li>
+          </ul>
+          <a href="#" class="btn btn--primary btn--lg">Get Started Free</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====== PRICING ====== -->
+    <section class="pricing" id="pricing">
+      <div class="container">
+        <div class="pricing__header">
+          <div class="section-tag">Pricing</div>
+          <h2 class="section-title">Choose Plan<br />That's Right For You</h2>
+          <p class="section-desc">Start free, scale when you're ready. No hidden fees.</p>
+          <div class="pricing__toggle">
+            <span class="toggle-label active" id="toggleMonthly">Monthly</span>
+            <button class="toggle-btn" id="toggleBtn" aria-label="Toggle billing period">
+              <span class="toggle-thumb"></span>
+            </button>
+            <span class="toggle-label" id="toggleYearly">Yearly <em class="discount">–20%</em></span>
+          </div>
+        </div>
+        <div class="pricing__grid">
+          <!-- Free -->
+          <div class="pricing-card">
+            <div class="pricing-card__header">
+              <h3>Free</h3>
+              <div class="pricing-card__price">
+                <span class="currency">$</span><span class="amount" data-monthly="0" data-yearly="0">0</span>
+                <span class="period">/mo</span>
+              </div>
+              <p>Perfect for individuals getting started.</p>
+            </div>
+            <ul class="pricing-card__features">
+              <li><span class="check">✓</span> Up to 3 projects</li>
+              <li><span class="check">✓</span> 1 GB Cloud Storage</li>
+              <li><span class="check">✓</span> Basic analytics</li>
+              <li><span class="check">✓</span> Community support</li>
+              <li class="disabled"><span class="cross">✕</span> Team collaboration</li>
+              <li class="disabled"><span class="cross">✕</span> Priority support</li>
+            </ul>
+            <a href="#" class="btn btn--outline btn--full">Get Started</a>
+          </div>
+          <!-- Pro (highlighted) -->
+          <div class="pricing-card pricing-card--featured">
+            <div class="pricing-card__badge">Most Popular</div>
+            <div class="pricing-card__header">
+              <h3>Pro</h3>
+              <div class="pricing-card__price">
+                <span class="currency">$</span><span class="amount" data-monthly="12" data-yearly="10">12</span>
+                <span class="period">/mo</span>
+              </div>
+              <p>Best for growing teams and businesses.</p>
+            </div>
+            <ul class="pricing-card__features">
+              <li><span class="check">✓</span> Unlimited projects</li>
+              <li><span class="check">✓</span> 50 GB Cloud Storage</li>
+              <li><span class="check">✓</span> Advanced analytics</li>
+              <li><span class="check">✓</span> Team collaboration</li>
+              <li><span class="check">✓</span> Priority support</li>
+              <li><span class="check">✓</span> API access</li>
+            </ul>
+            <a href="#" class="btn btn--primary-dark btn--full">Get Started</a>
+          </div>
+          <!-- Business -->
+          <div class="pricing-card">
+            <div class="pricing-card__header">
+              <h3>Business</h3>
+              <div class="pricing-card__price">
+                <span class="currency">$</span><span class="amount" data-monthly="18" data-yearly="15">18</span>
+                <span class="period">/mo</span>
+              </div>
+              <p>For large teams with advanced needs.</p>
+            </div>
+            <ul class="pricing-card__features">
+              <li><span class="check">✓</span> Everything in Pro</li>
+              <li><span class="check">✓</span> 200 GB Cloud Storage</li>
+              <li><span class="check">✓</span> Custom integrations</li>
+              <li><span class="check">✓</span> Dedicated account manager</li>
+              <li><span class="check">✓</span> SSO & advanced security</li>
+              <li><span class="check">✓</span> Custom contracts</li>
+            </ul>
+            <a href="#" class="btn btn--outline btn--full">Get Started</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====== TESTIMONIALS ====== -->
+    <section class="testimonials" id="testimonials">
+      <div class="container">
+        <div class="testimonials__header">
+          <div class="section-tag section-tag--light">Testimonials</div>
+          <h2 class="section-title section-title--light">People are Saying<br />About Bocas</h2>
+          <p class="section-desc section-desc--light">Thousands of teams trust Bocas to keep their work flowing smoothly.</p>
+        </div>
+        <div class="testimonials__grid">
+          <div class="testimonial-card">
+            <div class="testimonial-card__stars">★★★★★</div>
+            <blockquote>
+              "Bocas completely transformed how our remote team collaborates. Productivity went up by 40% in the first month. I can't imagine going back."
+            </blockquote>
+            <div class="testimonial-card__author">
+              <img src="https://i.pravatar.cc/48?img=1" alt="Sarah Mitchell" />
+              <div>
+                <strong>Sarah Mitchell</strong>
+                <span>Product Manager, Acme Corp</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card testimonial-card--featured">
+            <div class="testimonial-card__stars">★★★★★</div>
+            <blockquote>
+              "The analytics dashboard alone saved us hours every week. Our stakeholders love the reports we can now generate in seconds."
+            </blockquote>
+            <div class="testimonial-card__author">
+              <img src="https://i.pravatar.cc/48?img=5" alt="James Okonkwo" />
+              <div>
+                <strong>James Okonkwo</strong>
+                <span>CTO, TechFlow Inc.</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-card__stars">★★★★★</div>
+            <blockquote>
+              "Setup took 10 minutes and our whole team was onboarded the same day. The cloud storage and collaboration tools are unbeatable."
+            </blockquote>
+            <div class="testimonial-card__author">
+              <img src="https://i.pravatar.cc/48?img=9" alt="Léa Dubois" />
+              <div>
+                <strong>Léa Dubois</strong>
+                <span>Design Lead, Studio Nord</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonials__avatars">
+          <img src="https://i.pravatar.cc/40?img=2" alt="User" />
+          <img src="https://i.pravatar.cc/40?img=3" alt="User" />
+          <img src="https://i.pravatar.cc/40?img=4" alt="User" />
+          <img src="https://i.pravatar.cc/40?img=6" alt="User" />
+          <img src="https://i.pravatar.cc/40?img=7" alt="User" />
+          <span class="avatars-count">+25K happy users</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====== CTA BANNER ====== -->
+    <section class="cta-banner">
+      <div class="container cta-banner__inner">
+        <h2>Ready to boost your team's productivity?</h2>
+        <p>Start for free — no credit card required.</p>
+        <a href="#" class="btn btn--primary btn--lg">Get Started Free</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ====== FOOTER ====== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <a href="#" class="navbar__logo footer__logo">
+          <span class="logo-dot"></span>Bocas
+        </a>
+        <p>The all-in-one productivity platform for modern teams. Collaborate, automate, and grow.</p>
+        <div class="footer__social">
+          <a href="#" aria-label="Twitter">
+            <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M22.46 6c-.77.35-1.6.58-2.46.69.88-.53 1.56-1.37 1.88-2.38-.83.5-1.75.85-2.72 1.05C18.37 4.5 17.26 4 16 4c-2.35 0-4.27 1.92-4.27 4.29 0 .34.04.67.11.98C8.28 9.09 5.11 7.38 3 4.79c-.37.63-.58 1.37-.58 2.15 0 1.49.75 2.81 1.91 3.56-.71 0-1.37-.2-1.95-.5v.03c0 2.08 1.48 3.82 3.44 4.21a4.22 4.22 0 01-1.93.07 4.28 4.28 0 004 2.98 8.521 8.521 0 01-5.33 1.84c-.34 0-.68-.02-1.02-.06C3.44 20.29 5.7 21 8.12 21 16 21 20.33 14.46 20.33 8.79c0-.19 0-.37-.01-.56.84-.6 1.56-1.36 2.14-2.23z"/></svg>
+          </a>
+          <a href="#" aria-label="LinkedIn">
+            <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+          </a>
+          <a href="#" aria-label="GitHub">
+            <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="footer__links">
+        <div class="footer__col">
+          <h4>Product</h4>
+          <a href="#">Features</a>
+          <a href="#">Pricing</a>
+          <a href="#">Changelog</a>
+          <a href="#">Roadmap</a>
+        </div>
+        <div class="footer__col">
+          <h4>Company</h4>
+          <a href="#">About</a>
+          <a href="#">Blog</a>
+          <a href="#">Careers</a>
+          <a href="#">Press</a>
+        </div>
+        <div class="footer__col">
+          <h4>Support</h4>
+          <a href="#">Help Centre</a>
+          <a href="#">Documentation</a>
+          <a href="#">Status</a>
+          <a href="#">Contact</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <div class="container">
+        <p>© 2026 Bocas. All rights reserved.</p>
+        <div class="footer__legal">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Cookies</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
